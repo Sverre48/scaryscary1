@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: #ffe6ef;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#app {
+  width: 100%;
+  max-width: 700px;
+  padding: 30px;
+}
+
+.page {
+  display: none;
+  background: #fff0f6;
+  padding: 40px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+.page.visible {
+  display: block;
+}
+
+h1, h2 {
+  margin-bottom: 20px;
+  color: #b3005e;
+}
+
+p {
+  margin-bottom: 18px;
+  font-size: 18px;
+  color: #4a0033;
+  line-height: 1.5;
+}
+
+.intro {
+  font-size: 20px;
+}
+
+.question {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+button {
+  padding: 14px 30px;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  background: #ff4d88;
+  color: white;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.no {
+  background: #999;
+}
+
+.yes {
+  background: #ff2f75;
+}
+
+.balloons {
+  font-size: 42px;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+  100% { transform: translateY(0); }
+}
+
+/* Floating hearts */
+.decorations {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.heart {
+  position: absolute;
+  font-size: 26px;
+  animation: floatUp 6s linear infinite;
+  opacity: 0.8;
+}
+
+.heart:nth-child(1) { left: 20%; animation-delay: 0s; }
+.heart:nth-child(2) { left: 40%; animation-delay: 2s; }
+.heart:nth-child(3) { left: 60%; animation-delay: 4s; }
+.heart:nth-child(4) { left: 80%; animation-delay: 1s; }
+
+@keyframes floatUp {
+  from {
+    bottom: -50px;
+    transform: translateX(0);
+  }
+  to {
+    bottom: 110%;
+    transform: translateX(-20px);
+  }
+}
+
+/* Plushies / Hello Kitty row */
+.plushies {
+  margin-top: 25px;
+  font-size: 32px;
+  opacity: 0.9;
+}
